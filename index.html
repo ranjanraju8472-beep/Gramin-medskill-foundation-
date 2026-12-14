@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gramin Medskill Foundation - rural health awareness and medical skill development in Madhubani, Bihar.">
+  <meta name="theme-color" content="#087849">
+  <title>Gramin Medskill Foundation | Healthy Villages, Empowered India</title>
+  <style>
+    :root{--green:#087849;--deep:#064b36;--orange:#ef8617;--blue:#1768a5;--ink:#18312a;--muted:#63736d;--paper:#f7faf8;--white:#fff;--line:#e1ebe5;--shadow:0 12px 34px rgba(15,60,40,.09)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+    a{color:inherit}
+    .container{width:min(1140px,92%);margin:auto}
+    .topbar{background:var(--deep);color:#fff;font-size:.88rem;padding:7px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 15px #143c2810}
+    .navwrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand img{display:block;width:210px;height:72px;object-fit:contain}
+    nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    nav a{text-decoration:none;font-weight:700;font-size:.91rem;color:#29443a}
+    nav a:hover{color:var(--green)}
+    .nav-actions{display:flex;gap:8px;align-items:center}
+    button,.btn{border:0;border-radius:9px;padding:11px 17px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+    .lang{background:#edf5ef;color:var(--deep)}
+    .primary{background:var(--green);color:#fff}
+    .secondary{background:#fff;color:var(--green);border:1px solid #cfe2d6}
+    .orange{background:var(--orange);color:#fff}
+    .menu-btn{display:none;background:#edf5ef;color:var(--deep);font-size:1.2rem}
+    .hero{background:linear-gradient(115deg,rgba(3,57,42,.94),rgba(8,120,73,.82)),url('') center/cover;color:#fff;padding:86px 0 78px}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+    .eyebrow{display:inline-block;border:1px solid #ffffff55;border-radius:99px;padding:5px 13px;font-size:.88rem;margin-bottom:18px}
+    h1{font-size:clamp(2.25rem,5vw,4rem);line-height:1.13;max-width:760px;margin-bottom:18px}
+    .hero p{font-size:1.1rem;max-width:700px;color:#eaf6ef;margin-bottom:25px}
+    .hero-card{background:#fff;color:var(--ink);padding:24px;border-radius:20px;box-shadow:var(--shadow)}
+    .hero-card img{width:100%;max-height:220px;object-fit:contain}
+    .hero-card h3{color:var(--green);margin:10px 0 5px}
+    .hero-card p{color:var(--muted);font-size:.94rem;margin:0}
+    section{padding:76px 0}
+    .section-head{text-align:center;max-width:760px;margin:0 auto 38px}
+    .section-head .kicker{color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:.09em;font-size:.78rem}
+    h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.2;color:var(--deep);margin:7px 0 12px}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+    .about-panel{background:#eaf4ed;border-radius:20px;padding:30px}
+    .about-panel h3{color:var(--deep);margin-bottom:12px}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .fact{background:#fff;padding:15px;border-radius:12px;border:1px solid var(--line)}
+    .fact strong{display:block;color:var(--green);font-size:1.1rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;padding:25px;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+    .icon{font-size:2rem;margin-bottom:12px}
+    .card h3{color:var(--green);margin-bottom:8px}
+    .soft{background:#edf5ef}
+    .notice{background:#fff8e9;border-left:4px solid var(--orange);padding:15px 18px;border-radius:8px;color:#654719;margin-top:22px;font-size:.92rem}
+    .steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .step{background:#fff;border:1px solid var(--line);padding:22px;border-radius:14px}
+    .step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;background:var(--green);color:#fff;width:34px;height:34px;border-radius:50%;font-weight:800;margin-bottom:12px}
+    .donate{background:linear-gradient(115deg,#064b36,#087849);color:#fff;text-align:center}
+    .donate h2{color:#fff}
+    .donate p{max-width:760px;margin:0 auto 20px;color:#e9f4ed}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:25px}
+    .contact-info,.form-card{background:#fff;padding:26px;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .contact-info p{margin:12px 0;overflow-wrap:anywhere}
+    .contact-info a{color:var(--green);font-weight:700;text-decoration:none}
+    form{display:grid;gap:13px}
+    label{font-weight:700;font-size:.9rem}
+    input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cddbd2;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+    textarea{min-height:110px;resize:vertical}
+    .form-note{font-size:.82rem;color:var(--muted)}
+    footer{background:#102e25;color:#e9f4ed;padding:35px 0}
+    footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+    footer a{color:#fff}
+    .legal{font-size:.82rem;color:#c8d9d0;margin-top:15px;max-width:900px}
+    @media(max-width:900px){.navwrap{flex-wrap:wrap;padding:10px 0}.menu-btn{display:inline-flex}nav{display:none;width:100%;padding:8px 0 15px;flex-direction:column;align-items:flex-start}nav.open{display:flex}.nav-actions{margin-left:auto}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:480px}.cards,.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.brand img{width:165px;height:60px}.hero{padding:62px 0}.cards,.steps,.facts{grid-template-columns:1fr}section{padding:58px 0}.topbar .container{font-size:.78rem}.nav-actions button{padding:9px 12px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container">
+    <span data-en="Madhubani, Bihar, India" data-hi="मधुबनी, बिहार, भारत">Madhubani, Bihar, India</span>
+    <span><a href="tel:+919973977720" style="color:white;text-decoration:none">☎ 9973977720</a> &nbsp;|&nbsp; <a href="mailto:ranjanraju8472@gmail.com" style="color:white;text-decoration:none">✉ Email</a></span>
+  </div></div>
+
+  <header>
+    <div class="container navwrap">
+      <a class="brand" href="#home" aria-label="Gramin Medskill Foundation home"><img src="logo.png" alt="Gramin Medskill Foundation logo"></a>
+      <div class="nav-actions">
+        <button class="lang" id="languageButton" type="button">हिंदी</button>
+        <button class="menu-btn" id="menuButton" type="button" aria-label="Open menu">☰</button>
+      </div>
+      <nav id="mainNav">
+        <a href="#home" data-en="Home" data-hi="होम">Home</a>
+        <a href="#about" data-en="About" data-hi="हमारे बारे में">About</a>
+        <a href="#mission" data-en="Mission" data-hi="लक्ष्य">Mission</a>
+        <a href="#programs" data-en="Programs" data-hi="कार्यक्रम">Programs</a>
+        <a href="#volunteer" data-en="Volunteer" data-hi="स्वयंसेवक">Volunteer</a>
+        <a href="#donate" data-en="Donate" data-hi="सहयोग">Donate</a>
+        <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-en="Section 8 Company • Madhubani, Bihar" data-hi="सेक्शन 8 कंपनी • मधुबनी, बिहार">Section 8 Company • Madhubani, Bihar</span>
+          <h1 data-en="Healthy Villages, Empowered India" data-hi="स्वस्थ गाँव – सशक्त भारत">Healthy Villages, Empowered India</h1>
+          <p data-en="Working towards rural health awareness and skill development by connecting communities with responsible learning and healthcare initiatives." data-hi="ग्रामीण स्वास्थ्य जागरूकता और कौशल विकास के लिए समुदायों को जिम्मेदार प्रशिक्षण एवं स्वास्थ्य पहलों से जोड़ने का प्रयास।">Working towards rural health awareness and skill development by connecting communities with responsible learning and healthcare initiatives.</p>
+          <a class="btn orange" href="#about" data-en="Know Our Work" data-hi="हमारे कार्य जानें">Know Our Work</a>
+          <a class="btn secondary" href="#contact" data-en="Get in Touch" data-hi="संपर्क करें">Get in Touch</a>
+        </div>
+        <div class="hero-card">
+          <img src="logo.png" alt="Foundation emblem">
+          <h3 data-en="Healthcare • Skill Development • Community Empowerment" data-hi="स्वास्थ्य सेवा • कौशल विकास • सामुदायिक सशक्तिकरण">Healthcare • Skill Development • Community Empowerment</h3>
+          <p data-en="A community-focused initiative based in Madhubani, Bihar." data-hi="मधुबनी, बिहार से संचालित समुदाय-केंद्रित पहल।">A community-focused initiative based in Madhubani, Bihar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="Who we are" data-hi="हम कौन हैं">Who we are</span><h2 data-en="About the Foundation" data-hi="हमारी संस्था के बारे में">About the Foundation</h2><p data-en="A Section 8 company working for public-benefit objectives." data-hi="जनहित के उद्देश्यों के लिए कार्यरत एक सेक्शन 8 कंपनी।">A Section 8 company working for public-benefit objectives.</p></div>
+        <div class="about-grid">
+          <div>
+            <h3 data-en="Building healthier and more capable rural communities" data-hi="स्वस्थ और सक्षम ग्रामीण समुदायों का निर्माण">Building healthier and more capable rural communities</h3>
+            <p data-en="Gramin Medskill Foundation aims to promote health awareness and support access to appropriate skill-development opportunities in rural communities. We seek to work with qualified trainers, healthcare institutions and community partners." data-hi="Gramin Medskill Foundation का उद्देश्य ग्रामीण समुदायों में स्वास्थ्य जागरूकता बढ़ाना और उपयुक्त कौशल-विकास अवसरों तक पहुँच में सहयोग करना है। हम योग्य प्रशिक्षकों, स्वास्थ्य संस्थानों और सामुदायिक भागीदारों के साथ काम करने का प्रयास करते हैं।">Gramin Medskill Foundation aims to promote health awareness and support access to appropriate skill-development opportunities in rural communities. We seek to work with qualified trainers, healthcare institutions and community partners.</p>
+            <div class="notice" data-en="Training and health-related activities will be conducted only through appropriately qualified persons and in compliance with applicable laws. The Foundation does not represent unqualified persons as medical practitioners." data-hi="प्रशिक्षण और स्वास्थ्य-संबंधी गतिविधियाँ केवल उचित योग्यता वाले व्यक्तियों के माध्यम से तथा लागू कानूनों के अनुसार संचालित की जाएँगी। संस्था किसी अयोग्य व्यक्ति को मेडिकल प्रैक्टिशनर के रूप में प्रस्तुत नहीं करती।">Training and health-related activities will be conducted only through appropriately qualified persons and in compliance with applicable laws. The Foundation does not represent unqualified persons as medical practitioners.</div>
+          </div>
+          <div class="about-panel">
+            <h3 data-en="Organization details" data-hi="संस्था का विवरण">Organization details</h3>
+            <div class="facts">
+              <div class="fact"><span data-en="Legal form" data-hi="कानूनी स्वरूप">Legal form</span><strong>Section 8 Company</strong></div>
+              <div class="fact"><span data-en="Location" data-hi="कार्य क्षेत्र">Location</span><strong>Madhubani, Bihar</strong></div>
+              <div class="fact"><span data-en="CIN" data-hi="सीआईएन">CIN</span><strong style="font-size:.9rem">U86900BR2026NPL085011</strong></div>
+              <div class="fact"><span data-en="Focus" data-hi="मुख्य कार्य">Focus</span><strong data-en="Health & Skills" data-hi="स्वास्थ्य व कौशल">Health & Skills</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="mission">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="Our purpose" data-hi="हमारा उद्देश्य">Our purpose</span><h2 data-en="Mission, Vision & Values" data-hi="मिशन, विजन और मूल्य">Mission, Vision & Values</h2></div>
+        <div class="cards">
+          <article class="card"><div class="icon">🎯</div><h3 data-en="Our Mission" data-hi="हमारा मिशन">Our Mission</h3><p data-en="To encourage rural health awareness and connect young people with suitable, responsible skill-development opportunities." data-hi="ग्रामीण स्वास्थ्य जागरूकता को बढ़ावा देना और युवाओं को उपयुक्त एवं जिम्मेदार कौशल-विकास अवसरों से जोड़ना।">To encourage rural health awareness and connect young people with suitable, responsible skill-development opportunities.</p></article>
+          <article class="card"><div class="icon">🌱</div><h3 data-en="Our Vision" data-hi="हमारा विजन">Our Vision</h3><p data-en="Healthy, informed and empowered rural communities." data-hi="स्वस्थ, जागरूक और सशक्त ग्रामीण समुदाय।">Healthy, informed and empowered rural communities.</p></article>
+          <article class="card"><div class="icon">🤝</div><h3 data-en="Our Values" data-hi="हमारे मूल्य">Our Values</h3><p data-en="Service, dignity, inclusion, transparency, accountability and community partnership." data-hi="सेवा, सम्मान, समावेशिता, पारदर्शिता, जवाबदेही और सामुदायिक साझेदारी।">Service, dignity, inclusion, transparency, accountability and community partnership.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="What we focus on" data-hi="हमारी प्राथमिकताएँ">What we focus on</span><h2 data-en="Programs & Initiatives" data-hi="कार्यक्रम और पहल">Programs & Initiatives</h2><p data-en="Program descriptions are indicative; publish dates and outcomes only after activities are confirmed." data-hi="कार्यक्रमों का विवरण प्रस्तावित है; गतिविधियों की पुष्टि के बाद ही तारीख और परिणाम प्रकाशित करें।">Program descriptions are indicative; publish dates and outcomes only after activities are confirmed.</p></div>
+        <div class="cards">
+          <article class="card"><div class="icon">🩺</div><h3 data-en="Medical Skill Development" data-hi="मेडिकल कौशल विकास">Medical Skill Development</h3><p data-en="Skill-development opportunities in collaboration with qualified trainers and authorized institutions." data-hi="योग्य प्रशिक्षकों और अधिकृत संस्थानों के सहयोग से कौशल-विकास के अवसर।">Skill-development opportunities in collaboration with qualified trainers and authorized institutions.</p></article>
+          <article class="card"><div class="icon">❤️</div><h3 data-en="Health Awareness" data-hi="स्वास्थ्य जागरूकता">Health Awareness</h3><p data-en="Community information sessions on hygiene, nutrition, prevention and when to seek qualified medical care." data-hi="स्वच्छता, पोषण, बचाव और योग्य चिकित्सा सहायता कब लें—इस पर सामुदायिक जागरूकता।">Community information sessions on hygiene, nutrition, prevention and when to seek qualified medical care.</p></article>
+          <article class="card"><div class="icon">👥</div><h3 data-en="Community Empowerment" data-hi="सामुदायिक सशक्तिकरण">Community Empowerment</h3><p data-en="Connecting rural communities with learning resources, local partners and relevant support services." data-hi="ग्रामीण समुदायों को सीखने के संसाधनों, स्थानीय भागीदारों और उपयोगी सहायता सेवाओं से जोड़ना।">Connecting rural communities with learning resources, local partners and relevant support services.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="volunteer">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="Join us" data-hi="हमसे जुड़ें">Join us</span><h2 data-en="Volunteer & Training Enquiry" data-hi="स्वयंसेवक और प्रशिक्षण पूछताछ">Volunteer & Training Enquiry</h2><p data-en="Send an enquiry to express interest. This static website does not store applications online." data-hi="अपनी रुचि बताने के लिए पूछताछ भेजें। यह सामान्य वेबसाइट आवेदन ऑनलाइन सेव नहीं करती।">Send an enquiry to express interest. This static website does not store applications online.</p></div>
+        <div class="steps">
+          <div class="step"><h3 data-en="Share your interest" data-hi="अपनी रुचि बताएँ">Share your interest</h3><p data-en="Choose whether you are interested in volunteering or a training enquiry." data-hi="बताएँ कि आप स्वयंसेवा या प्रशिक्षण में रुचि रखते हैं।">Choose whether you are interested in volunteering or a training enquiry.</p></div>
+          <div class="step"><h3 data-en="Foundation review" data-hi="संस्था द्वारा समीक्षा">Foundation review</h3><p data-en="The team can review your enquiry and contact you for relevant details." data-hi="टीम आपकी पूछताछ की समीक्षा कर आवश्यक जानकारी के लिए संपर्क कर सकती है।">The team can review your enquiry and contact you for relevant details.</p></div>
+          <div class="step"><h3 data-en="Next steps" data-hi="अगले चरण">Next steps</h3><p data-en="Any activity or training will depend on eligibility, availability and applicable requirements." data-hi="कोई भी गतिविधि या प्रशिक्षण पात्रता, उपलब्धता और लागू आवश्यकताओं पर निर्भर करेगा।">Any activity or training will depend on eligibility, availability and applicable requirements.</p></div>
+        </div>
+        <div class="form-card" style="max-width:760px;margin:25px auto 0">
+          <form id="enquiryForm">
+            <div><label for="fullName" data-en="Full name" data-hi="पूरा नाम">Full name</label><input id="fullName" name="fullName" required maxlength="80" autocomplete="name"></div>
+            <div><label for="email" data-en="Email address" data-hi="ईमेल पता">Email address</label><input id="email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+            <div><label for="interest" data-en="Enquiry type" data-hi="पूछताछ का प्रकार">Enquiry type</label><select id="interest" name="interest"><option value="Volunteer">Volunteer</option><option value="Training enquiry">Training enquiry</option><option value="Partnership">Partnership</option><option value="Other">Other</option></select></div>
+            <div><label for="message" data-en="Message" data-hi="संदेश">Message</label><textarea id="message" name="message" required maxlength="1500"></textarea></div>
+            <button class="primary" type="submit" data-en="Prepare email enquiry" data-hi="ईमेल पूछताछ तैयार करें">Prepare email enquiry</button>
+            <p class="form-note" data-en="Your email app will open with a draft. Review it before sending. Do not include medical records or sensitive personal information." data-hi="आपके ईमेल ऐप में ड्राफ्ट खुलेगा। भेजने से पहले जाँच लें। मेडिकल रिकॉर्ड या संवेदनशील निजी जानकारी न भेजें।">Your email app will open with a draft. Review it before sending. Do not include medical records or sensitive personal information.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="donate" id="donate">
+      <div class="container">
+        <span class="kicker" style="color:#ffd18d" data-en="Support the mission" data-hi="मिशन में सहयोग करें">Support the mission</span>
+        <h2 data-en="Support Rural Health & Skill Development" data-hi="ग्रामीण स्वास्थ्य और कौशल विकास में सहयोग करें">Support Rural Health & Skill Development</h2>
+        <p data-en="Interested in supporting the Foundation? Contact us to learn about current needs, lawful contribution routes and available documentation. Do not transfer money to an unverified account." data-hi="संस्था को सहयोग देना चाहते हैं? वर्तमान आवश्यकताओं, वैध योगदान माध्यमों और उपलब्ध दस्तावेज़ों की जानकारी के लिए संपर्क करें। किसी अप्रमाणित खाते में धन न भेजें।">Interested in supporting the Foundation? Contact us to learn about current needs, lawful contribution routes and available documentation. Do not transfer money to an unverified account.</p>
+        <a class="btn orange" href="mailto:ranjanraju8472@gmail.com?subject=Donation%20and%20Support%20Enquiry" data-en="Donation Enquiry" data-hi="डोनेशन पूछताछ">Donation Enquiry</a>
+        <p style="font-size:.86rem;margin-top:16px" data-en="No online payment gateway is connected on this website yet." data-hi="इस वेबसाइट पर अभी कोई ऑनलाइन पेमेंट गेटवे जुड़ा नहीं है।">No online payment gateway is connected on this website yet.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="Talk to us" data-hi="हमसे बात करें">Talk to us</span><h2 data-en="Contact the Foundation" data-hi="संस्था से संपर्क करें">Contact the Foundation</h2><p data-en="For general information, volunteering, training enquiries and partnerships." data-hi="सामान्य जानकारी, स्वयंसेवा, प्रशिक्षण पूछताछ और साझेदारी के लिए।">For general information, volunteering, training enquiries and partnerships.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 data-en="Contact details" data-hi="संपर्क विवरण">Contact details</h3>
+            <p><strong data-en="Organization" data-hi="संस्था">Organization</strong><br>Gramin Medskill Foundation</p>
+            <p><strong data-en="Registered office / work location" data-hi="पंजीकृत कार्यालय / कार्य क्षेत्र">Registered office / work location</strong><br>Madhubani, Bihar, India</p>
+            <p><strong>CIN</strong><br>U86900BR2026NPL085011</p>
+            <p><strong data-en="Phone" data-hi="फोन">Phone</strong><br><a href="tel:+919973977720">+91 9973977720</a></p>
+            <p><strong>Email</strong><br><a href="mailto:ranjanraju8472@gmail.com">ranjanraju8472@gmail.com</a></p>
+            <a class="btn primary" href="https://wa.me/919973977720" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <div class="form-card">
+            <h3 data-en="Quick contact" data-hi="त्वरित संपर्क">Quick contact</h3>
+            <form id="contactForm">
+              <div><label for="contactName" data-en="Your name" data-hi="आपका नाम">Your name</label><input id="contactName" required maxlength="80"></div>
+              <div><label for="contactEmail" data-en="Your email" data-hi="आपका ईमेल">Your email</label><input id="contactEmail" type="email" required maxlength="120"></div>
+              <div><label for="contactMessage" data-en="How can we help?" data-hi="हम आपकी कैसे मदद कर सकते हैं?">How can we help?</label><textarea id="contactMessage" required maxlength="1500"></textarea></div>
+              <button class="primary" type="submit" data-en="Create email" data-hi="ईमेल तैयार करें">Create email</button>
+              <p class="form-note" data-en="This form opens your email app; it does not send or save data by itself." data-hi="यह फॉर्म आपका ईमेल ऐप खोलता है; यह स्वयं डेटा न भेजता है और न सेव करता है।">This form opens your email app; it does not send or save data by itself.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div><strong>GRAMIN MEDSKILL FOUNDATION</strong><br><span data-en="Healthy Villages, Empowered India" data-hi="स्वस्थ गाँव – सशक्त भारत">Healthy Villages, Empowered India</span></div>
+        <div><a href="#about" data-en="About" data-hi="हमारे बारे में">About</a> &nbsp;|&nbsp; <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></div>
+      </div>
+      <p class="legal" data-en="The information on this website is provided for general awareness. Company details and CIN have been entered as supplied by the organization and should be checked against the Certificate of Incorporation and MCA records before publication. Tax exemptions, CSR eligibility and foreign contributions are subject to separate legal approvals and applicable laws. Website enquiries are not medical advice." data-hi="इस वेबसाइट की जानकारी सामान्य जागरूकता के लिए है। कंपनी का विवरण और CIN संस्था द्वारा दिए गए अनुसार दर्ज किए गए हैं; प्रकाशित करने से पहले इन्हें Certificate of Incorporation और MCA रिकॉर्ड से जाँचें। कर छूट, CSR पात्रता और विदेशी योगदान अलग कानूनी अनुमतियों तथा लागू कानूनों के अधीन हैं। वेबसाइट पर दी गई जानकारी चिकित्सा सलाह नहीं है।">The information on this website is provided for general awareness. Company details and CIN have been entered as supplied by the organization and should be checked against the Certificate of Incorporation and MCA records before publication. Tax exemptions, CSR eligibility and foreign contributions are subject to separate legal approvals and applicable laws. Website enquiries are not medical advice.</p>
+      <p style="margin-top:15px;font-size:.85rem">© <span id="year"></span> Gramin Medskill Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const languageButton = document.getElementById('languageButton');
+    let currentLanguage = 'en';
+
+    function setLanguage(language) {
+      currentLanguage = language;
+      document.documentElement.lang = language;
+      document.querySelectorAll('[data-en][data-hi]').forEach(element => {
+        element.textContent = element.dataset[language];
+      });
+      languageButton.textContent = language === 'en' ? 'हिंदी' : 'English';
+    }
+
+    languageButton.addEventListener('click', () => {
+      setLanguage(currentLanguage === 'en' ? 'hi' : 'en');
+    });
+
+    document.getElementById('menuButton').addEventListener('click', () => {
+      document.getElementById('mainNav').classList.toggle('open');
+    });
+
+    document.querySelectorAll('#mainNav a').forEach(link => {
+      link.addEventListener('click', () => document.getElementById('mainNav').classList.remove('open'));
+    });
+
+    function openEmail(subject, body) {
+      const url = 'mailto:ranjanraju8472@gmail.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      window.location.href = url;
+    }
+
+    document.getElementById('enquiryForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const data = new FormData(this);
+      const body = `Name: ${data.get('fullName')}\nEmail: ${data.get('email')}\nEnquiry: ${data.get('interest')}\nMessage: ${data.get('message')}`;
+      openEmail('Foundation enquiry - ' + data.get('interest'), body);
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const message = document.getElementById('contactMessage').value.trim();
+      openEmail('Website contact enquiry', `Name: ${name}\nEmail: ${email}\nMessage: ${message}`);
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
