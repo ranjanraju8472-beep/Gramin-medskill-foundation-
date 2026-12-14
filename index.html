@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="0ZGK-JOK1unSif_MqtcvfFROvUUONFA5_mEbTScxP8k" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gramin Medskill Foundation - rural health awareness and medical skill development in Benta, Darbhanga, Bihar.">
+  <meta name="theme-color" content="#087849">
+  <title>Gramin Medskill Foundation | Healthy Villages, Empowered India</title>
+  <style>
+    :root{--green:#087849;--deep:#064b36;--orange:#ef8617;--ink:#18312a;--muted:#63736d;--paper:#f7faf8;--white:#fff;--line:#e1ebe5;--shadow:0 14px 38px rgba(15,60,40,.10)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+    a{color:inherit}.container{width:min(1160px,92%);margin:auto}
+    .topbar{background:var(--deep);color:#fff;font-size:.86rem;padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .topbar a{color:#fff;text-decoration:none}
+    header{position:sticky;top:0;z-index:30;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 3px 18px #143c280c}
+    .navwrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand img{display:block;width:205px;height:70px;object-fit:contain}
+    nav{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+    nav a{text-decoration:none;font-weight:700;font-size:.9rem;color:#29443a}
+    nav a:hover{color:var(--green)}
+    .nav-actions{display:flex;gap:8px;align-items:center}
+    button,.btn{border:0;border-radius:10px;padding:11px 17px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.2s}
+    button:hover,.btn:hover{transform:translateY(-2px)}
+    .lang,.menu-btn{background:#edf5ef;color:var(--deep)}.primary{background:var(--green);color:#fff}.secondary{background:#fff;color:var(--green);border:1px solid #cfe2d6}.orange{background:var(--orange);color:#fff}
+    .menu-btn{display:none;font-size:1.15rem}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(100deg,rgba(3,48,35,.94),rgba(8,120,73,.72)),url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1900&q=85') center/cover;color:#fff;padding:92px 0 88px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+    .eyebrow{display:inline-block;border:1px solid #ffffff66;background:#ffffff12;border-radius:99px;padding:6px 14px;font-size:.86rem;margin-bottom:19px}
+    h1{font-size:clamp(2.4rem,5.3vw,4.4rem);line-height:1.08;max-width:760px;margin-bottom:20px;letter-spacing:-1.4px}
+    .hero-copy{font-size:1.1rem;max-width:690px;color:#eaf6ef;margin-bottom:27px}
+    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-card{background:#fff;color:var(--ink);padding:25px;border-radius:22px;box-shadow:0 24px 55px #001e143d}
+    .hero-card img{width:100%;height:190px;object-fit:cover;border-radius:14px}
+    .hero-card h3{color:var(--green);margin:15px 0 5px}
+    .hero-card p{color:var(--muted);font-size:.94rem}
+    section{padding:78px 0}
+    .section-head{text-align:center;max-width:780px;margin:0 auto 40px}
+    .kicker{color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.77rem}
+    h2{font-size:clamp(1.9rem,3.3vw,2.8rem);line-height:1.2;color:var(--deep);margin:8px 0 13px;letter-spacing:-.6px}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+    .photo-frame{position:relative}
+    .photo-frame img{width:100%;height:390px;object-fit:cover;border-radius:22px;box-shadow:var(--shadow);display:block}
+    .photo-tag{position:absolute;bottom:18px;left:18px;background:#fff;padding:10px 15px;border-radius:12px;color:var(--deep);font-weight:700;box-shadow:var(--shadow)}
+    .about-copy h3{font-size:1.55rem;color:var(--deep);margin-bottom:12px}
+    .about-copy p{color:var(--muted)}
+    .notice{background:#fff8e9;border-left:4px solid var(--orange);padding:15px 18px;border-radius:8px;color:#654719;margin-top:20px;font-size:.91rem}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+    .fact{background:#f0f7f2;padding:15px;border-radius:12px;border:1px solid var(--line);overflow-wrap:anywhere}
+    .fact span{display:block;color:var(--muted);font-size:.82rem}.fact strong{display:block;color:var(--green);font-size:1rem;margin-top:3px}
+    .soft{background:#edf5ef}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:.25s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(15,60,40,.14)}
+    .card img{width:100%;height:205px;object-fit:cover;display:block}
+    .card-content{padding:22px}
+    .card h3{color:var(--green);margin-bottom:8px;font-size:1.18rem}.card p{color:var(--muted);font-size:.94rem}
+    .vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .vision-card{position:relative;min-height:310px;border-radius:20px;overflow:hidden;color:#fff;display:flex;align-items:end;padding:27px;background-size:cover;background-position:center}
+    .vision-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,35,24,.9),rgba(0,35,24,.08))}
+    .vision-card>div{position:relative;z-index:1}.vision-card h3{font-size:1.55rem;margin-bottom:7px}.vision-card p{color:#eaf6ef}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .value{background:#fff;border:1px solid var(--line);padding:20px;border-radius:15px}.value strong{color:var(--green);display:block;margin-bottom:5px}
+    .steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .step{background:#fff;border:1px solid var(--line);padding:23px;border-radius:15px}
+    .step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;background:var(--green);color:#fff;width:35px;height:35px;border-radius:50%;font-weight:800;margin-bottom:12px}
+    .step h3{color:var(--deep);margin-bottom:6px}.step p{color:var(--muted);font-size:.94rem}
+    .form-card{background:#fff;padding:27px;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);max-width:790px;margin:28px auto 0}
+    form{display:grid;gap:13px}label{font-weight:700;font-size:.9rem}
+    input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cddbd2;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+    input:focus,select:focus,textarea:focus{outline:2px solid #8bc5a4;border-color:var(--green)}
+    textarea{min-height:110px;resize:vertical}.form-note{font-size:.82rem;color:var(--muted)}
+    .donate{background:linear-gradient(115deg,#064b36,#087849);color:#fff;text-align:center}
+    .donate h2{color:#fff}.donate p{max-width:760px;margin:0 auto 22px;color:#e9f4ed}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:25px;align-items:stretch}
+    .contact-info,.owner-card{background:#fff;padding:27px;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .contact-info h3,.owner-card h3{color:var(--deep);font-size:1.35rem;margin-bottom:12px}
+    .contact-info p{margin:13px 0;overflow-wrap:anywhere}.contact-info a,.owner-card a{color:var(--green);font-weight:700;text-decoration:none}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .owner-card{display:flex;gap:20px;align-items:center;background:linear-gradient(135deg,#f0f8f2,#fff)}
+    .owner-avatar{width:78px;height:78px;flex:0 0 78px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-size:1.7rem;font-weight:800}
+    .owner-card p{color:var(--muted);margin:4px 0}
+    footer{background:#102e25;color:#e9f4ed;padding:42px 0 22px}
+    .foot-grid{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:28px}
+    footer h3,footer h4{color:#fff;margin-bottom:10px}footer p,footer li{color:#c8d9d0;font-size:.92rem}
+    footer ul{list-style:none}footer li{margin:6px 0}footer a{color:#fff;text-decoration:none}
+    .footer-bottom{border-top:1px solid #ffffff25;margin-top:28px;padding-top:17px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#c8d9d0;font-size:.82rem}
+    @media(max-width:940px){.navwrap{flex-wrap:wrap;padding:9px 0}.menu-btn{display:inline-flex}nav{display:none;width:100%;padding:8px 0 15px;flex-direction:column;align-items:flex-start}nav.open{display:flex}.nav-actions{margin-left:auto}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:520px}.cards,.steps,.values{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:620px){.brand img{width:165px;height:58px}.hero{padding:65px 0}.hero-card img{height:160px}.cards,.steps,.values,.facts,.vision-grid{grid-template-columns:1fr}section{padding:58px 0}.topbar .container{font-size:.76rem}.nav-actions button{padding:9px 12px}.photo-frame img{height:270px}.owner-card{align-items:flex-start}.foot-grid{grid-template-columns:1fr}.hero-buttons .btn{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container">
+    <span data-en="19 Benta, Laheriasarai, Darbhanga, Bihar – 846003, India" data-hi="19, बेंटा, लहेरियासराय, दरभंगा, बिहार – 846003, भारत">19 Benta, Laheriasarai, Darbhanga, Bihar – 846003, India</span>
+    <span><a href="tel:+919973977720">☎ 9973977720</a> &nbsp;|&nbsp; <a href="mailto:ranjanraju8472@gmail.com">✉ Email</a></span>
+  </div></div>
+  <header>
+    <div class="container navwrap">
+      <a class="brand" href="#home" aria-label="Gramin Medskill Foundation home"><img src="logo.png" alt="Gramin Medskill Foundation logo"></a>
+      <div class="nav-actions">
+        <button class="lang" id="languageButton" type="button">हिंदी</button>
+        <button class="menu-btn" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+      <nav id="mainNav">
+        <a href="#home" data-en="Home" data-hi="होम">Home</a><a href="#about" data-en="About" data-hi="हमारे बारे में">About</a>
+        <a href="#mission" data-en="Mission & Vision" data-hi="मिशन और विजन">Mission & Vision</a><a href="#programs" data-en="Programs" data-hi="कार्यक्रम">Programs</a>
+        <a href="#volunteer" data-en="Volunteer" data-hi="स्वयंसेवक">Volunteer</a><a href="#donate" data-en="Support" data-hi="सहयोग">Support</a><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-en="Section 8 Company • Darbhanga, Bihar" data-hi="सेक्शन 8 कंपनी • दरभंगा, बिहार">Section 8 Company • Darbhanga, Bihar</span>
+          <h1 data-en="Healthy Villages, Empowered India" data-hi="स्वस्थ गाँव – सशक्त भारत">Healthy Villages, Empowered India</h1>
+          <p class="hero-copy" data-en="Working towards rural health awareness and skill development by connecting communities with responsible learning and healthcare initiatives." data-hi="ग्रामीण स्वास्थ्य जागरूकता और कौशल विकास के लिए समुदायों को जिम्मेदार प्रशिक्षण एवं स्वास्थ्य पहलों से जोड़ने का प्रयास।">Working towards rural health awareness and skill development by connecting communities with responsible learning and healthcare initiatives.</p>
+          <div class="hero-buttons"><a class="btn orange" href="#about" data-en="Know Our Work" data-hi="हमारे कार्य जानें">Know Our Work</a><a class="btn secondary" href="#contact" data-en="Get in Touch" data-hi="संपर्क करें">Get in Touch</a></div>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85" alt="Healthcare professionals discussing community health">
+          <h3 data-en="Healthcare • Skill Development • Community Empowerment" data-hi="स्वास्थ्य जागरूकता • कौशल विकास • सामुदायिक सशक्तिकरण">Healthcare • Skill Development • Community Empowerment</h3>
+          <p data-en="A community-focused initiative based in Darbhanga, Bihar." data-hi="दरभंगा, बिहार में स्थित समुदाय-केंद्रित पहल।">A community-focused initiative based in Darbhanga, Bihar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="photo-frame"><img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1100&q=85" alt="Community members joining hands in a community support activity"><span class="photo-tag" data-en="Community first" data-hi="समुदाय सबसे पहले">Community first</span></div>
+        <div class="about-copy">
+          <span class="kicker" data-en="Who we are" data-hi="हम कौन हैं">Who we are</span>
+          <h2 data-en="About the Foundation" data-hi="हमारी संस्था के बारे में">About the Foundation</h2>
+          <h3 data-en="Building healthier and more capable rural communities" data-hi="स्वस्थ और सक्षम ग्रामीण समुदायों का निर्माण">Building healthier and more capable rural communities</h3>
+          <p data-en="Gramin Medskill Foundation aims to promote health awareness and support access to appropriate skill-development opportunities in rural communities. We seek to work with qualified trainers, healthcare institutions and community partners." data-hi="Gramin Medskill Foundation का उद्देश्य ग्रामीण समुदायों में स्वास्थ्य जागरूकता बढ़ाना और उपयुक्त कौशल-विकास अवसरों तक पहुँच में सहयोग करना है। हम योग्य प्रशिक्षकों, स्वास्थ्य संस्थानों और सामुदायिक भागीदारों के साथ काम करने का प्रयास करते हैं।">Gramin Medskill Foundation aims to promote health awareness and support access to appropriate skill-development opportunities in rural communities. We seek to work with qualified trainers, healthcare institutions and community partners.</p>
+          <div class="notice" data-en="Training and health-related activities will be conducted only through appropriately qualified persons and in compliance with applicable laws. The Foundation does not represent unqualified persons as medical practitioners." data-hi="प्रशिक्षण और स्वास्थ्य-संबंधी गतिविधियाँ केवल उचित योग्यता वाले व्यक्तियों के माध्यम से तथा लागू कानूनों के अनुसार संचालित की जाएँगी। संस्था किसी अयोग्य व्यक्ति को मेडिकल प्रैक्टिशनर के रूप में प्रस्तुत नहीं करती।">Training and health-related activities will be conducted only through appropriately qualified persons and in compliance with applicable laws. The Foundation does not represent unqualified persons as medical practitioners.</div>
+          <div class="facts">
+            <div class="fact"><span data-en="Legal form" data-hi="कानूनी स्वरूप">Legal form</span><strong>Section 8 Company</strong></div>
+            <div class="fact"><span data-en="Registered address" data-hi="पता">Registered address</span><strong>19 Benta, Laheriasarai, Darbhanga, Bihar – 846003</strong></div>
+            <div class="fact"><span data-en="CIN" data-hi="सीआईएन">CIN</span><strong>U86900BR2026NPL085011</strong></div>
+            <div class="fact"><span data-en="Focus" data-hi="मुख्य कार्य">Focus</span><strong data-en="Health & Skills" data-hi="स्वास्थ्य व कौशल">Health & Skills</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="mission">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="Our purpose" data-hi="हमारा उद्देश्य">Our purpose</span><h2 data-en="Mission, Vision & Values" data-hi="मिशन, विजन और मूल्य">Mission, Vision & Values</h2><p data-en="A commitment to healthier, informed and empowered communities." data-hi="स्वस्थ, जागरूक और सशक्त समुदायों के लिए एक प्रतिबद्धता।">A commitment to healthier, informed and empowered communities.</p></div>
+        <div class="vision-grid">
+          <article class="vision-card" style="background-image:url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1100&q=85')"><div><h3 data-en="Our Mission" data-hi="हमारा मिशन">Our Mission</h3><p data-en="To encourage rural health awareness and connect young people with suitable, responsible skill-development opportunities through qualified partners." data-hi="ग्रामीण स्वास्थ्य जागरूकता को बढ़ावा देना और योग्य भागीदारों के माध्यम से युवाओं को उपयुक्त एवं जिम्मेदार कौशल-विकास अवसरों से जोड़ना।">To encourage rural health awareness and connect young people with suitable, responsible skill-development opportunities through qualified partners.</p></div></article>
+          <article class="vision-card" style="background-image:url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1100&q=85')"><div><h3 data-en="Our Vision" data-hi="हमारा विजन">Our Vision</h3><p data-en="A future where rural communities are healthier, better informed and able to access learning and support opportunities with dignity." data-hi="ऐसा भविष्य जहाँ ग्रामीण समुदाय अधिक स्वस्थ, जागरूक हों और सम्मान के साथ शिक्षा तथा सहयोग के अवसर प्राप्त कर सकें।">A future where rural communities are healthier, better informed and able to access learning and support opportunities with dignity.</p></div></article>
+        </div>
+        <div class="values">
+          <div class="value"><strong data-en="Service & dignity" data-hi="सेवा और सम्मान">Service & dignity</strong><p data-en="Treating every community member with respect." data-hi="हर समुदाय के व्यक्ति के साथ सम्मानपूर्ण व्यवहार।">Treating every community member with respect.</p></div>
+          <div class="value"><strong data-en="Transparency" data-hi="पारदर्शिता">Transparency</strong><p data-en="Clear communication and responsible use of resources." data-hi="स्पष्ट संवाद और संसाधनों का जिम्मेदार उपयोग।">Clear communication and responsible use of resources.</p></div>
+          <div class="value"><strong data-en="Inclusion & partnership" data-hi="समावेशिता और साझेदारी">Inclusion & partnership</strong><p data-en="Working with communities and qualified partners." data-hi="समुदायों और योग्य भागीदारों के साथ मिलकर काम करना।">Working with communities and qualified partners.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="What we focus on" data-hi="हमारी प्राथमिकताएँ">What we focus on</span><h2 data-en="Programs & Initiatives" data-hi="कार्यक्रम और पहल">Programs & Initiatives</h2><p data-en="These are focus areas and proposed initiatives. Dates and outcomes should be added only when activities are confirmed." data-hi="ये संस्था के कार्यक्षेत्र और प्रस्तावित पहल हैं। गतिविधियों की पुष्टि के बाद ही तारीख और परिणाम प्रकाशित करें।">These are focus areas and proposed initiatives. Dates and outcomes should be added only when activities are confirmed.</p></div>
+        <div class="cards">
+          <article class="card"><img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=900&q=85" alt="Healthcare learning and training setting"><div class="card-content"><h3 data-en="Medical Skill Development" data-hi="मेडिकल कौशल विकास">Medical Skill Development</h3><p data-en="Skill-development opportunities in collaboration with qualified trainers and authorized institutions." data-hi="योग्य प्रशिक्षकों और अधिकृत संस्थानों के सहयोग से कौशल-विकास के अवसर।">Skill-development opportunities in collaboration with qualified trainers and authorized institutions.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=900&q=85" alt="Health awareness and wellness concept"><div class="card-content"><h3 data-en="Health Awareness" data-hi="स्वास्थ्य जागरूकता">Health Awareness</h3><p data-en="Community information on hygiene, nutrition, prevention and when to seek qualified medical care." data-hi="स्वच्छता, पोषण, बचाव और योग्य चिकित्सा सहायता कब लें—इस पर सामुदायिक जागरूकता।">Community information on hygiene, nutrition, prevention and when to seek qualified medical care.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85" alt="People participating in a community gathering"><div class="card-content"><h3 data-en="Community Empowerment" data-hi="सामुदायिक सशक्तिकरण">Community Empowerment</h3><p data-en="Connecting rural communities with learning resources, local partners and relevant support services." data-hi="ग्रामीण समुदायों को सीखने के संसाधनों, स्थानीय भागीदारों और उपयोगी सहायता सेवाओं से जोड़ना।">Connecting rural communities with learning resources, local partners and relevant support services.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="volunteer">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="Join us" data-hi="हमसे जुड़ें">Join us</span><h2 data-en="Volunteer & Training Enquiry" data-hi="स्वयंसेवक और प्रशिक्षण पूछताछ">Volunteer & Training Enquiry</h2><p data-en="Send an enquiry to express interest. This website opens an email draft and does not store applications online." data-hi="अपनी रुचि बताने के लिए पूछताछ भेजें। यह वेबसाइट ईमेल ड्राफ्ट खोलती है और आवेदन ऑनलाइन सेव नहीं करती।">Send an enquiry to express interest. This website opens an email draft and does not store applications online.</p></div>
+        <div class="steps">
+          <div class="step"><h3 data-en="Share your interest" data-hi="अपनी रुचि बताएँ">Share your interest</h3><p data-en="Choose whether you are interested in volunteering, training or partnership." data-hi="बताएँ कि आप स्वयंसेवा, प्रशिक्षण या साझेदारी में रुचि रखते हैं।">Choose whether you are interested in volunteering, training or partnership.</p></div>
+          <div class="step"><h3 data-en="Enquiry review" data-hi="पूछताछ की समीक्षा">Enquiry review</h3><p data-en="The Foundation can review your message and contact you for relevant details." data-hi="संस्था आपके संदेश की समीक्षा कर आवश्यक जानकारी के लिए संपर्क कर सकती है।">The Foundation can review your message and contact you for relevant details.</p></div>
+          <div class="step"><h3 data-en="Next steps" data-hi="अगले चरण">Next steps</h3><p data-en="Activities and training depend on eligibility, availability and applicable requirements." data-hi="गतिविधियाँ और प्रशिक्षण पात्रता, उपलब्धता तथा लागू आवश्यकताओं पर निर्भर करेंगे।">Activities and training depend on eligibility, availability and applicable requirements.</p></div>
+        </div>
+        <div class="form-card">
+          <form id="enquiryForm">
+            <div><label for="fullName" data-en="Full name" data-hi="पूरा नाम">Full name</label><input id="fullName" name="fullName" required maxlength="80" autocomplete="name"></div>
+            <div><label for="email" data-en="Email address" data-hi="ईमेल पता">Email address</label><input id="email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+            <div><label for="interest" data-en="Enquiry type" data-hi="पूछताछ का प्रकार">Enquiry type</label><select id="interest" name="interest"><option value="Volunteer">Volunteer</option><option value="Training enquiry">Training enquiry</option><option value="Partnership">Partnership</option><option value="Other">Other</option></select></div>
+            <div><label for="message" data-en="Message" data-hi="संदेश">Message</label><textarea id="message" name="message" required maxlength="1500"></textarea></div>
+            <button class="primary" type="submit" data-en="Prepare email enquiry" data-hi="ईमेल पूछताछ तैयार करें">Prepare email enquiry</button>
+            <p class="form-note" data-en="Your email app will open with a draft. Review it before sending. Do not include medical records or sensitive personal information." data-hi="आपके ईमेल ऐप में ड्राफ्ट खुलेगा। भेजने से पहले जाँच लें। मेडिकल रिकॉर्ड या संवेदनशील निजी जानकारी न भेजें।">Your email app will open with a draft. Review it before sending. Do not include medical records or sensitive personal information.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="donate" id="donate">
+      <div class="container"><span class="kicker" style="color:#ffd18d" data-en="Support the mission" data-hi="मिशन में सहयोग करें">Support the mission</span>
+        <h2 data-en="Support Rural Health & Skill Development" data-hi="ग्रामीण स्वास्थ्य और कौशल विकास में सहयोग करें">Support Rural Health & Skill Development</h2>
+        <p data-en="Your encouragement and responsible collaboration can help strengthen awareness, learning and community support. Please contact the Foundation for verified information about ways to support its work." data-hi="आपका प्रोत्साहन और जिम्मेदार सहयोग जागरूकता, शिक्षा और सामुदायिक सहायता को मजबूत कर सकता है। संस्था के कार्यों में सहयोग के तरीकों की प्रमाणित जानकारी के लिए संपर्क करें।">Your encouragement and responsible collaboration can help strengthen awareness, learning and community support. Please contact the Foundation for verified information about ways to support its work.</p>
+        <a class="btn orange" href="#contact" data-en="Contact the Foundation" data-hi="संस्था से संपर्क करें">Contact the Foundation</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><span class="kicker" data-en="We are here to connect" data-hi="हमसे जुड़ें">We are here to connect</span><h2 data-en="Contact the Foundation" data-hi="संस्था से संपर्क करें">Contact the Foundation</h2><p data-en="For general information, training enquiries and collaboration, reach us using the details below." data-hi="सामान्य जानकारी, प्रशिक्षण पूछताछ और सहयोग के लिए नीचे दिए गए विवरण से संपर्क करें।">For general information, training enquiries and collaboration, reach us using the details below.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 data-en="Official contact details" data-hi="आधिकारिक संपर्क विवरण">Official contact details</h3>
+            <p>📍 <strong data-en="Address:" data-hi="पता:">Address:</strong> 19, Benta, Laheriasarai, Darbhanga, Bihar – 846003, India</p>
+            <p>☎ <strong data-en="Phone:" data-hi="फोन:">Phone:</strong> <a href="tel:+919973977720">+91 9973977720</a></p>
+            <p>✉ <strong data-en="Email:" data-hi="ईमेल:">Email:</strong> <a href="mailto:ranjanraju8472@gmail.com">ranjanraju8472@gmail.com</a></p>
+            <div class="contact-actions"><a class="btn primary" href="tel:+919973977720" data-en="Call us" data-hi="कॉल करें">Call us</a><a class="btn secondary" href="https://wa.me/919973977720" target="_blank" rel="noopener" data-en="WhatsApp" data-hi="व्हाट्सऐप">WhatsApp</a><a class="btn secondary" href="mailto:ranjanraju8472@gmail.com" data-en="Send email" data-hi="ईमेल भेजें">Send email</a></div>
+          </div>
+          <div class="owner-card">
+            <div class="owner-avatar" aria-hidden="true">SY</div>
+            <div><span class="kicker" data-en="Founder / Owner" data-hi="संस्थापक / ऑनर">Founder / Owner</span><h3>Sanjay Kumar Yadav</h3><p data-en="Gramin Medskill Foundation" data-hi="ग्रामीण मेडस्किल फाउंडेशन">Gramin Medskill Foundation</p>
+              <p>☎ <a href="tel:+919973977720">+91 9973977720</a></p><p>✉ <a href="mailto:ranjanraju8472@gmail.com">ranjanraju8472@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+        <p class="form-note" style="text-align:center;margin-top:18px" data-en="The contact details above are displayed as provided. Please verify organizational and legal details before publishing." data-hi="ऊपर दिए गए संपर्क विवरण आपके द्वारा दिए गए अनुसार रखे गए हैं। प्रकाशित करने से पहले संस्था और कानूनी विवरण की पुष्टि कर लें।">The contact details above are displayed as provided. Please verify organizational and legal details before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div><h3>Gramin Medskill Foundation</h3><p data-en="Healthy Villages, Empowered India. Working towards rural health awareness and responsible skill development." data-hi="स्वस्थ गाँव – सशक्त भारत। ग्रामीण स्वास्थ्य जागरूकता और जिम्मेदार कौशल विकास के लिए प्रयासरत।">Healthy Villages, Empowered India. Working towards rural health awareness and responsible skill development.</p></div>
+        <div><h4 data-en="Quick links" data-hi="महत्वपूर्ण लिंक">Quick links</h4><ul><li><a href="#about" data-en="About us" data-hi="हमारे बारे में">About us</a></li><li><a href="#mission" data-en="Mission & Vision" data-hi="मिशन और विजन">Mission & Vision</a></li><li><a href="#programs" data-en="Programs" data-hi="कार्यक्रम">Programs</a></li><li><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></li></ul></div>
+        <div><h4 data-en="Owner contact" data-hi="ऑनर का संपर्क">Owner contact</h4><p><strong>Sanjay Kumar Yadav</strong></p><p><a href="tel:+919973977720">+91 9973977720</a></p><p><a href="mailto:ranjanraju8472@gmail.com">ranjanraju8472@gmail.com</a></p><p>19 Benta, Laheriasarai, Darbhanga, Bihar – 846003</p></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Gramin Medskill Foundation. All rights reserved.</span><span data-en="Service • Dignity • Community" data-hi="सेवा • सम्मान • समुदाय">Service • Dignity • Community</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const languageButton=document.getElementById('languageButton');
+    const menuButton=document.getElementById('menuButton');
+    const mainNav=document.getElementById('mainNav');
+    let currentLanguage='en';
+    languageButton.addEventListener('click',()=>{
+      currentLanguage=currentLanguage==='en'?'hi':'en';
+      document.documentElement.lang=currentLanguage;
+      document.querySelectorAll('[data-en][data-hi]').forEach(el=>{
+        el.textContent=el.getAttribute('data-'+currentLanguage);
+      });
+      languageButton.textContent=currentLanguage==='en'?'हिंदी':'English';
+    });
+    menuButton.addEventListener('click',()=>{
+      const opened=mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded',String(opened));
+      menuButton.textContent=opened?'✕':'☰';
+    });
+    mainNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+      mainNav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded','false');
+      menuButton.textContent='☰';
+    }));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit',event=>{
+      event.preventDefault();
+      const name=document.getElementById('fullName').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const interest=document.getElementById('interest').value;
+      const message=document.getElementById('message').value.trim();
+      const subject=encodeURIComponent('Website enquiry - '+interest);
+      const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nEnquiry type: '+interest+'\n\nMessage:\n'+message);
+      window.location.href='mailto:ranjanraju8472@gmail.com?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
