@@ -1,276 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Gramin Medskill Foundation works to strengthen rural healthcare through medical skill training, health awareness and community support in Bihar.">
-  <meta name="keywords" content="Gramin Medskill Foundation, rural healthcare, medical skill training, health awareness, NGO, Darbhanga Bihar">
-  <meta name="author" content="Gramin Medskill Foundation">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Gramin Medskill Foundation">
-  <meta property="og:description" content="Stronger Skills. Healthier Communities.">
-  <meta property="og:type" content="website">
-  <meta name="theme-color" content="#14532d">
-  <title>Gramin Medskill Foundation | Stronger Skills. Healthier Communities.</title>
-  <link rel="canonical" href="https://ranjanraju8472-beep.github.io/Gramin-medskill-foundation-/">
-  <style>
-    :root{--green:#14532d;--green2:#166534;--gold:#d6a63b;--cream:#fffdf6;--ink:#183126;--muted:#5d6b62;--white:#fff}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
-    a{color:inherit;text-decoration:none}
-    .container{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:20;background:#fffffff2;backdrop-filter:blur(10px);box-shadow:0 2px 14px #102b1714}
-    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);letter-spacing:.2px}
-    .brand img{width:56px;height:56px;object-fit:contain}
-    .brand span{font-size:1.02rem;line-height:1.2}
-    nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-    nav a{font-size:.91rem;font-weight:700;color:#294b37}
-    nav a:hover{color:#a87913}
-    .menu-btn{display:none;border:0;background:var(--green);color:white;padding:9px 12px;border-radius:8px;font-size:1.1rem}
-    .hero{background:linear-gradient(115deg,#0d3b24ed,#14532de8),url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:100px 0 92px}
-    .hero-content{max-width:760px}
-    .eyebrow{color:#f3d78e;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.82rem}
-    h1{font-size:clamp(2.35rem,6vw,4.6rem);line-height:1.08;margin:14px 0 20px}
-    .hero p{font-size:1.15rem;max-width:650px;color:#f0f5ef}
-    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
-    .btn{display:inline-block;padding:12px 22px;border-radius:7px;font-weight:800;transition:.2s}
-    .btn-gold{background:var(--gold);color:#172b1d}
-    .btn-light{border:1px solid #ffffffa8;color:white}
-    .btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
-    section{padding:76px 0}
-    .section-head{text-align:center;max-width:760px;margin:0 auto 38px}
-    .kicker{color:#a87913;text-transform:uppercase;letter-spacing:1.8px;font-size:.78rem;font-weight:800}
-    h2{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.2;color:var(--green);margin:8px 0 13px}
-    .section-head p,.muted{color:var(--muted)}
-    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
-    .photo{min-height:350px;border-radius:18px;background:url('https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:16px 16px 0 #e9d9a9}
-    .about-copy h2{margin-top:8px}
-    .about-copy p{margin:12px 0;color:var(--muted)}
-    .pill{display:inline-block;background:#edf5ee;color:var(--green);padding:7px 12px;border-radius:30px;font-weight:700;font-size:.84rem;margin:5px 5px 0 0}
-    .soft{background:var(--cream)}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .card{padding:26px;background:white;border:1px solid #e8eee8;border-radius:14px;box-shadow:0 8px 25px #17351d0a}
-    .card .icon{width:48px;height:48px;border-radius:12px;background:#edf5ee;display:grid;place-items:center;font-size:1.45rem;margin-bottom:15px}
-    .card h3{color:var(--green);margin-bottom:8px;font-size:1.15rem}
-    .card p{color:var(--muted);font-size:.96rem}
-    .mission-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-    .mission{padding:30px;border-radius:14px;background:var(--green);color:white}
-    .mission h3{color:#f1d58d;font-size:1.35rem;margin-bottom:10px}
-    .mission p{color:#edf4ed}
-    .impact{background:linear-gradient(120deg,#123e27,#17633a);color:white}
-    .impact h2{color:white}
-    .impact .section-head p{color:#e3eee5}
-    .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
-    .impact-item{padding:22px;border:1px solid #ffffff35;border-radius:12px}
-    .impact-item strong{display:block;font-size:1.2rem;color:#f1d58d;margin-bottom:5px}
-    .impact-item span{font-size:.92rem;color:#edf4ed}
-    .notice{padding:18px 20px;border-left:4px solid var(--gold);background:#fff9e9;border-radius:7px;color:#574a2a;margin-top:22px}
-    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
-    .contact-panel{background:var(--green);color:white;border-radius:15px;padding:30px}
-    .contact-panel h3{font-size:1.4rem;color:#f1d58d;margin-bottom:15px}
-    .contact-panel p{margin:10px 0;color:#edf4ed;overflow-wrap:anywhere}
-    form{background:#f8faf7;padding:28px;border-radius:15px;border:1px solid #e7eee7}
-    label{display:block;font-weight:700;margin:12px 0 5px}
-    input,textarea{width:100%;padding:12px;border:1px solid #cbd8cc;border-radius:7px;font:inherit;background:white}
-    textarea{min-height:120px;resize:vertical}
-    button[type=submit]{border:0;cursor:pointer;margin-top:16px}
-    footer{background:#0b2d1b;color:#dce9de;padding:30px 0}
-    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    footer small{color:#b9cbbb}
-    .top{position:fixed;right:18px;bottom:18px;background:var(--gold);color:#17331f;padding:10px 14px;border-radius:50%;font-weight:900;box-shadow:0 4px 16px #0002}
-    @media(max-width:820px){
-      .menu-btn{display:block}
-      nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 4%;box-shadow:0 8px 15px #0001;flex-direction:column;align-items:flex-start}
-      nav.open{display:flex}
-      .about-grid,.contact-grid{grid-template-columns:1fr}
-      .cards{grid-template-columns:repeat(2,1fr)}
-      .photo{min-height:280px}
-    }
-    @media(max-width:560px){
-      .hero{padding:76px 0}
-      section{padding:58px 0}
-      .cards,.mission-grid,.impact-grid{grid-template-columns:1fr}
-      .brand img{width:48px;height:48px}
-      .brand span{font-size:.9rem}
-    }
-  </style>
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"NGO",
-    "name":"Gramin Medskill Foundation",
-    "description":"A Section 8 company working to strengthen rural healthcare through medical skill training and health awareness.",
-    "address":{
-      "@type":"PostalAddress",
-      "streetAddress":"19, Beta, Laheriasarai",
-      "addressLocality":"Darbhanga",
-      "addressRegion":"Bihar",
-      "postalCode":"846003",
-      "addressCountry":"IN"
-    },
-    "email":"ranjanraju8472@gmail.com",
-    "url":"https://ranjanraju8472-beep.github.io/Gramin-medskill-foundation-/"
-  }
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3b2e">
+<meta name="description" content="Gramin Medskill Foundation works to strengthen rural healthcare through medical skill development, health awareness and community support in Bihar.">
+<meta property="og:title" content="Gramin Medskill Foundation">
+<meta property="og:description" content="Stronger skills. Healthier villages. A better tomorrow.">
+<meta property="og:type" content="website">
+<title>Gramin Medskill Foundation | Healthcare for Every Village</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#0b3b2e;--green:#176b4b;--mint:#dff3e9;--lime:#c7ef75;--gold:#f1bd55;--ink:#14251d;--muted:#64736b;--paper:#fbfcf8;--line:#e5ebe5;--white:#fff;--shadow:0 20px 60px #0b3b2e12}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+h1,h2,h3,h4{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.04em}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1160px,91%);margin:auto}
+.announcement{background:var(--forest);color:#e7f4eb;text-align:center;padding:8px 15px;font-size:.78rem;letter-spacing:.04em}
+.header{position:sticky;top:0;z-index:50;background:#fbfcf8ed;backdrop-filter:blur(16px);border-bottom:1px solid #e8eee8}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;color:var(--forest);line-height:1.05}
+.brand img{width:51px;height:51px;object-fit:contain}
+.brand small{display:block;font-size:.62rem;letter-spacing:.16em;color:var(--green);margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:.88rem;font-weight:700;color:#42564a}
+.navlinks a:hover{color:var(--green)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 21px;font:700 .9rem "DM Sans";cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.03)}
+.btn-primary{background:var(--lime);color:var(--forest)}
+.btn-dark{background:var(--forest);color:white}
+.btn-outline{border:1px solid #b8c9bd;color:var(--forest);background:transparent}
+.menu{display:none;background:none;border:0;font-size:1.6rem;color:var(--forest)}
+.hero{padding:76px 0 84px;background:radial-gradient(circle at 80% 15%,#dff3e9 0,transparent 30%),linear-gradient(120deg,#f8fbf5,#f0f7ed);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:50px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:.76rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(2.7rem,5.8vw,5.3rem);color:var(--forest);margin:20px 0}
+.hero h1 em{font-style:normal;color:var(--green);position:relative}
+.hero-copy{font-size:1.1rem;color:#5c6e63;max-width:560px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}
+.hero-note{font-size:.82rem;color:#718077}
+.hero-visual{position:relative;min-height:500px}
+.hero-photo{position:absolute;inset:0 28px 28px 0;border-radius:34px 34px 120px 34px;background:linear-gradient(#0b3b2e12,#0b3b2e20),url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:var(--shadow)}
+.float-card{position:absolute;background:white;border:1px solid #e7eee8;border-radius:18px;padding:18px 20px;box-shadow:var(--shadow)}
+.float-card strong{display:block;font:800 1rem Manrope;color:var(--forest)}
+.float-card span{font-size:.78rem;color:var(--muted)}
+.float-one{left:-28px;bottom:0;max-width:220px}
+.float-two{right:0;top:35px;max-width:180px}
+.float-icon{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--mint);margin-bottom:8px;font-size:1.2rem}
+.trustbar{background:white;border-block:1px solid var(--line);padding:22px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.trust-grid strong{display:block;color:var(--forest);font:800 1rem Manrope}
+.trust-grid span{font-size:.76rem;color:var(--muted)}
+section{padding:88px 0}
+.section-top{max-width:700px;margin-bottom:40px}
+.section-top.center{text-align:center;margin:0 auto 44px}
+.kicker{font-size:.75rem;color:var(--green);font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.section-top h2{font-size:clamp(2rem,4vw,3.35rem);color:var(--forest);margin:13px 0 15px}
+.section-top p{color:var(--muted);font-size:1.02rem}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.about-image{height:480px;border-radius:26px;background:url('https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative}
+.image-tag{position:absolute;right:-20px;bottom:28px;background:var(--lime);color:var(--forest);padding:18px 22px;border-radius:16px;font-weight:800;max-width:190px;box-shadow:var(--shadow)}
+.about-copy h2{font-size:clamp(2rem,4vw,3.2rem);color:var(--forest);margin:14px 0}
+.about-copy p{color:var(--muted);margin:14px 0}
+.checklist{list-style:none;margin:22px 0;display:grid;gap:11px}
+.checklist li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:#405448}
+.checklist li:before{content:"✓";display:grid;place-items:center;flex:0 0 23px;height:23px;border-radius:50%;background:var(--mint);color:var(--green);font-weight:900}
+.bg-mint{background:#edf6ef}
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.program{background:white;border:1px solid #e3ece4;border-radius:20px;padding:27px;transition:.25s}
+.program:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.program-icon{width:54px;height:54px;display:grid;place-items:center;border-radius:16px;background:var(--mint);font-size:1.5rem;margin-bottom:22px}
+.program h3{font-size:1.2rem;color:var(--forest);margin-bottom:10px}
+.program p{font-size:.92rem;color:var(--muted)}
+.program a{display:inline-block;margin-top:18px;color:var(--green);font-weight:800;font-size:.85rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.split-card{padding:38px;border-radius:24px;background:var(--forest);color:white;min-height:260px}
+.split-card.alt{background:var(--lime);color:var(--forest)}
+.split-card .kicker{color:var(--gold)}
+.split-card.alt .kicker{color:#416328}
+.split-card h3{font-size:2rem;margin:13px 0}
+.split-card p{opacity:.85;max-width:470px}
+.donation{background:var(--forest);color:white;position:relative;overflow:hidden}
+.donation:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff1c;border-radius:50%;right:-130px;top:-170px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}
+.donation-grid{display:grid;grid-template-columns:1fr .9fr;gap:65px;align-items:center;position:relative;z-index:1}
+.donation .kicker{color:var(--lime)}
+.donation h2{font-size:clamp(2.1rem,4.5vw,3.8rem);margin:14px 0}
+.donation-copy{color:#d4e5d9;max-width:560px}
+.donation-points{display:grid;gap:13px;margin:25px 0}
+.donation-points div{display:flex;gap:12px;align-items:center;color:#eff8f0}
+.donation-points b{color:var(--lime)}
+.donation-box{background:white;color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 25px 70px #001d1280}
+.donation-box h3{color:var(--forest);font-size:1.55rem;margin-bottom:8px}
+.donation-box p{color:var(--muted);font-size:.9rem}
+.donation-options{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px 0}
+.amount{border:1px solid #cbd9ce;border-radius:10px;padding:12px 5px;text-align:center;font-weight:800;color:var(--forest);background:#f8fbf7;cursor:pointer}
+.amount.active,.amount:hover{background:var(--mint);border-color:var(--green)}
+.donation-box .btn{width:100%;margin-top:13px}
+.smallprint{font-size:.74rem!important;margin-top:12px}
+.transparency-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info{padding:25px;border:1px solid var(--line);background:white;border-radius:17px}
+.info h3{font-size:1.05rem;color:var(--forest);margin-bottom:10px}
+.info p{font-size:.9rem;color:var(--muted);overflow-wrap:anywhere}
+.info strong{color:var(--ink)}
+.cta-band{background:var(--mint);border-radius:25px;padding:38px 42px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.cta-band h2{font-size:clamp(1.6rem,3vw,2.4rem);color:var(--forest);max-width:620px}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px}
+.contact-card{background:var(--forest);color:white;border-radius:22px;padding:32px}
+.contact-card h3{font-size:1.6rem;color:var(--lime);margin-bottom:20px}
+.contact-line{padding:14px 0;border-bottom:1px solid #ffffff26}
+.contact-line:last-child{border:0}
+.contact-line small{display:block;color:#b9d2c2;text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;font-weight:800}
+.contact-line a,.contact-line span{font-weight:600;overflow-wrap:anywhere}
+.contact-form{padding:30px;background:white;border:1px solid var(--line);border-radius:22px}
+.contact-form h3{font-size:1.5rem;color:var(--forest);margin-bottom:15px}
+.field{margin:13px 0}
+.field label{display:block;font-size:.82rem;font-weight:700;margin-bottom:6px}
+.field input,.field textarea,.field select{width:100%;border:1px solid #d6e0d8;border-radius:10px;padding:13px;font:inherit;background:#fbfdfb}
+.field textarea{min-height:120px;resize:vertical}
+.footer{background:#082b21;color:#e6f0e8;padding:55px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .9fr;gap:35px;padding-bottom:35px}
+.footer h4{font-size:1rem;color:var(--lime);margin-bottom:15px;letter-spacing:0}
+.footer p,.footer a{color:#c1d2c6;font-size:.88rem}
+.footer-links{display:grid;gap:9px}
+.footer-bottom{border-top:1px solid #ffffff24;padding-top:20px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#a9c0b0;font-size:.78rem}
+.disclaimer{font-size:.76rem;color:#b6cbbd;margin-top:14px;max-width:720px}
+.backtop{position:fixed;right:18px;bottom:18px;width:45px;height:45px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--forest);font-size:1.3rem;font-weight:900;box-shadow:var(--shadow);z-index:30}
+@media(max-width:900px){.navlinks{gap:13px}.navlinks a{font-size:.8rem}.nav-actions .btn{padding:11px 14px}.hero-grid{gap:25px}.hero-visual{min-height:420px}.about-grid{gap:38px}.donation-grid{gap:30px}}
+@media(max-width:760px){
+ .nav{height:72px}.menu{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);padding:22px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.nav-actions{margin-left:auto}.nav-actions .btn-outline{display:none}
+ .hero{padding:55px 0}.hero-grid,.about-grid,.donation-grid,.contact-grid{grid-template-columns:1fr}.hero-visual{min-height:390px;margin:12px 12px 0 24px}.hero-photo{inset:0 12px 25px 0}.float-one{left:-20px}.float-two{right:-5px}.trust-grid{grid-template-columns:repeat(2,1fr);row-gap:22px}
+ section{padding:65px 0}.about-image{height:360px;margin-right:15px}.program-grid,.transparency-grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.cta-band{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+}
+@media(max-width:520px){.brand{font-size:.83rem}.brand img{width:43px;height:43px}.nav-actions .btn{font-size:.78rem;padding:10px 13px}.hero h1{font-size:2.8rem}.hero-copy{font-size:1rem}.hero-visual{min-height:330px}.float-card{padding:13px}.float-one{max-width:175px}.float-two{max-width:145px}.program-grid,.transparency-grid{grid-template-columns:1fr}.split-card{padding:28px}.donation-box{padding:23px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.cta-band{padding:28px}}
+</style>
 </head>
 <body>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#home" aria-label="Gramin Medskill Foundation home">
-      <img src="logo.png" alt="Gramin Medskill Foundation logo" onerror="this.style.display='none'">
-      <span>GRAMIN MEDSKILL<br>FOUNDATION</span>
-    </a>
-    <button class="menu-btn" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
-    <nav>
-      <a href="#home" onclick="closeMenu()">Home</a>
-      <a href="#about" onclick="closeMenu()">About</a>
-      <a href="#programs" onclick="closeMenu()">Our Work</a>
-      <a href="#mission" onclick="closeMenu()">Mission</a>
-      <a href="#transparency" onclick="closeMenu()">Transparency</a>
-      <a href="#contact" onclick="closeMenu()">Contact</a>
-    </nav>
-  </div>
+<div class="announcement">A community-focused Section 8 company working towards stronger rural healthcare in Bihar</div>
+<header class="header">
+ <div class="container nav">
+  <a class="brand" href="#home"><img src="logo.png" alt="Gramin Medskill Foundation logo" onerror="this.style.display='none'"><span>GRAMIN MEDSKILL<small>FOUNDATION</small></span></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+  <nav class="navlinks">
+   <a href="#home">Home</a><a href="#about">About</a><a href="#work">Our Work</a><a href="#donate">Donate</a><a href="#transparency">Transparency</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions"><a class="btn btn-outline" href="#contact">Partner With Us</a><a class="btn btn-dark" href="#donate">Donate Now ↗</a></div>
+ </div>
 </header>
 
 <main>
-  <section class="hero" id="home">
-    <div class="container hero-content">
-      <div class="eyebrow">Serving communities • Building skills</div>
-      <h1>Stronger Skills.<br>Healthier Communities.</h1>
-      <p>Gramin Medskill Foundation is committed to strengthening rural healthcare through medical skill development, health awareness and community-focused support.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="#programs">Explore Our Work</a>
-        <a class="btn btn-light" href="#contact">Support Our Mission</a>
-      </div>
-    </div>
-  </section>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">Rural healthcare • Skills • Awareness</div>
+   <h1>Healthier villages begin with <em>stronger skills.</em></h1>
+   <p class="hero-copy">We are working towards a future where rural communities have better access to health awareness, practical learning opportunities and responsible healthcare support.</p>
+   <div class="hero-buttons"><a class="btn btn-dark" href="#work">Explore Our Mission →</a><a class="btn btn-outline" href="#donate">Support the Cause ♡</a></div>
+   <div class="hero-note">Gramin Medskill Foundation · Darbhanga, Bihar</div>
+  </div>
+  <div class="hero-visual"><div class="hero-photo"></div>
+   <div class="float-card float-one"><div class="float-icon">🤝</div><strong>Community first</strong><span>Putting rural people and local needs at the heart of our work.</span></div>
+   <div class="float-card float-two"><div class="float-icon">✚</div><strong>Health & skills</strong><span>Awareness, learning and capacity building.</span></div>
+  </div>
+ </div>
+</section>
 
-  <section id="about">
-    <div class="container about-grid">
-      <div class="photo" role="img" aria-label="Healthcare professionals supporting community health"></div>
-      <div class="about-copy">
-        <div class="kicker">Who we are</div>
-        <h2>About Gramin Medskill Foundation</h2>
-        <p><strong>Gramin Medskill Foundation</strong> is a Section 8 company based in Darbhanga, Bihar. The Foundation aims to support stronger and more accessible rural healthcare by encouraging practical medical skill development and health awareness at the community level.</p>
-        <p>Our focus is on helping rural healthcare workers and community members access useful learning, reliable health information and pathways to better healthcare support.</p>
-        <span class="pill">Rural Healthcare</span><span class="pill">Skill Development</span><span class="pill">Health Awareness</span>
-      </div>
-    </div>
-  </section>
+<div class="trustbar"><div class="container trust-grid">
+ <div><strong>Section 8 Company</strong><span>Not-for-profit organisation</span></div>
+ <div><strong>Darbhanga, Bihar</strong><span>Our registered address</span></div>
+ <div><strong>Rural Healthcare</strong><span>Our focus area</span></div>
+ <div><strong>People First</strong><span>Our guiding principle</span></div>
+</div></div>
 
-  <section class="soft" id="programs">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">What we focus on</div>
-        <h2>Our Key Areas of Work</h2>
-        <p>Practical, community-oriented priorities for improving healthcare awareness and skills in rural areas.</p>
-      </div>
-      <div class="cards">
-        <article class="card"><div class="icon">🩺</div><h3>Medical Skill Training</h3><p>Promoting access to learning and skill-development opportunities for rural healthcare practitioners, with an emphasis on safe, responsible and appropriate practice.</p></article>
-        <article class="card"><div class="icon">🌿</div><h3>Health Awareness</h3><p>Encouraging awareness about preventive healthcare, hygiene, nutrition and timely access to qualified medical services.</p></article>
-        <article class="card"><div class="icon">🤝</div><h3>Community Support</h3><p>Working towards better access to basic healthcare guidance and support for underserved and economically weaker communities.</p></article>
-        <article class="card"><div class="icon">📚</div><h3>Learning & Capacity Building</h3><p>Supporting knowledge-sharing and capacity-building initiatives that contribute to stronger community health systems.</p></article>
-        <article class="card"><div class="icon">🏥</div><h3>Rural Health Initiatives</h3><p>Building partnerships and exploring responsible initiatives that connect rural communities with appropriate healthcare resources.</p></article>
-        <article class="card"><div class="icon">🌍</div><h3>Inclusive Development</h3><p>Promoting dignity, awareness and equitable opportunities so that rural communities can make informed health decisions.</p></article>
-      </div>
-    </div>
-  </section>
+<section id="about"><div class="container about-grid">
+ <div class="about-image"><div class="image-tag">Building healthier communities, one step at a time.</div></div>
+ <div class="about-copy"><div class="kicker">Who we are</div><h2>Care, learning and opportunity for every community.</h2>
+ <p><strong>Gramin Medskill Foundation</strong> is a Section 8 company based in Darbhanga, Bihar. The Foundation aims to strengthen rural healthcare through medical skill development, health awareness and community-centred support.</p>
+ <p>We believe that informed communities and capable local health workers can contribute to a stronger, more responsive rural health ecosystem.</p>
+ <ul class="checklist"><li>Promote responsible medical skill development</li><li>Spread preventive health awareness</li><li>Support underserved communities in finding appropriate care</li></ul>
+ <a class="btn btn-dark" href="#contact">Know More About Us →</a>
+ </div>
+</div></section>
 
-  <section id="mission">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">Our purpose</div>
-        <h2>Mission & Vision</h2>
-        <p>Building a future where rural communities are better informed and local healthcare capacity is stronger.</p>
-      </div>
-      <div class="mission-grid">
-        <article class="mission"><h3>Our Mission</h3><p>To promote rural medical skill development, health awareness and community support, helping improve access to responsible and affordable healthcare resources.</p></article>
-        <article class="mission"><h3>Our Vision</h3><p>Healthy, informed and empowered rural communities where people can access quality health information and appropriate healthcare support with dignity.</p></article>
-      </div>
-    </div>
-  </section>
+<section class="bg-mint" id="work"><div class="container">
+ <div class="section-top center"><div class="kicker">What drives us</div><h2>Our areas of work</h2><p>Our priorities are rooted in local needs, responsible practice and long-term community wellbeing.</p></div>
+ <div class="program-grid">
+  <article class="program"><div class="program-icon">🩺</div><h3>Medical Skill Development</h3><p>Encouraging learning and capacity building for rural healthcare practitioners through appropriate, safe and responsible training initiatives.</p><a href="#contact">Discuss training ↗</a></article>
+  <article class="program"><div class="program-icon">🌱</div><h3>Health Awareness</h3><p>Promoting awareness of prevention, hygiene, nutrition, early health-seeking and the importance of qualified medical advice.</p><a href="#contact">Support awareness ↗</a></article>
+  <article class="program"><div class="program-icon">🤲</div><h3>Community Health Support</h3><p>Working towards better connections between underserved communities and appropriate healthcare information and services.</p><a href="#contact">Explore partnership ↗</a></article>
+  <article class="program"><div class="program-icon">📖</div><h3>Learning & Capacity Building</h3><p>Supporting knowledge sharing and opportunities that strengthen local capacity and community understanding.</p><a href="#contact">Work with us ↗</a></article>
+  <article class="program"><div class="program-icon">🏥</div><h3>Rural Health Initiatives</h3><p>Developing community-oriented initiatives and partnerships to address rural health priorities responsibly.</p><a href="#contact">Start a conversation ↗</a></article>
+  <article class="program"><div class="program-icon">🌍</div><h3>Inclusive Development</h3><p>Working towards dignity, equal opportunity and accessible health information for rural and economically weaker communities.</p><a href="#contact">Join our mission ↗</a></article>
+ </div>
+</div></section>
 
-  <section class="impact">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">Our commitment</div>
-        <h2>Working for Better Rural Health</h2>
-        <p>We are focused on meaningful, transparent and community-centred work.</p>
-      </div>
-      <div class="impact-grid">
-        <div class="impact-item"><strong>Skill Development</strong><span>Encouraging practical learning and capacity building</span></div>
-        <div class="impact-item"><strong>Health Awareness</strong><span>Sharing useful and responsible health information</span></div>
-        <div class="impact-item"><strong>Community First</strong><span>Keeping rural and underserved communities at the centre</span></div>
-      </div>
-    </div>
-  </section>
+<section><div class="container">
+ <div class="section-top center"><div class="kicker">Our direction</div><h2>A clear purpose. A shared future.</h2></div>
+ <div class="split">
+  <div class="split-card"><div class="kicker">Our mission</div><h3>Make rural health knowledge more accessible.</h3><p>To promote rural medical skill development, health awareness and community support, contributing to access to responsible and affordable healthcare resources.</p></div>
+  <div class="split-card alt"><div class="kicker">Our vision</div><h3>Every village deserves the chance to thrive.</h3><p>Healthy, informed and empowered rural communities where people can access useful health information and appropriate healthcare support with dignity.</p></div>
+ </div>
+</div></section>
 
-  <section class="soft" id="transparency">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">Accountability</div>
-        <h2>Registration & Transparency</h2>
-        <p>We believe that public trust begins with accurate information and responsible governance.</p>
-      </div>
-      <div class="cards">
-        <article class="card"><h3>Legal Identity</h3><p>Organisation: Gramin Medskill Foundation<br>Legal form: Section 8 Company<br>CIN / Registration No.: U86900BR2026NPL085011</p></article>
-        <article class="card"><h3>Tax Registrations</h3><p>12AB and 80G approvals have been reported by the Foundation. Donors should verify the applicable approval details and validity directly with the Foundation before making a contribution.</p></article>
-        <article class="card"><h3>CSR-1 Status</h3><p>CSR-1 registration is not yet completed. The Foundation will update this section if its CSR-1 status changes.</p></article>
-      </div>
-      <div class="notice"><strong>Important:</strong> Please contact the Foundation for current project reports, audited financial information, registration documents and donation-related confirmation. No impact figures or beneficiary counts are published here unless formally verified.</div>
-    </div>
-  </section>
+<section class="donation" id="donate"><div class="container donation-grid">
+ <div><div class="kicker">Be part of the change</div><h2>Your support can help build healthier villages.</h2><p class="donation-copy">Your contribution can support community health awareness, learning resources and responsible rural healthcare initiatives as they are developed and approved.</p>
+  <div class="donation-points"><div><b>✓</b> Support community health awareness</div><div><b>✓</b> Help strengthen learning opportunities</div><div><b>✓</b> Encourage local partnerships and outreach</div></div>
+  <p class="hero-note" style="color:#b8d2c2">Please contact the Foundation to confirm current projects and verified donation instructions.</p>
+ </div>
+ <div class="donation-box"><h3>Support our mission</h3><p>Choose an amount to prepare a donation enquiry. A verified payment facility will be added when the Foundation's official bank/payment details are confirmed.</p>
+  <div class="donation-options"><button class="amount active" type="button" data-amount="500">₹500</button><button class="amount" type="button" data-amount="1000">₹1,000</button><button class="amount" type="button" data-amount="2500">₹2,500</button></div>
+  <div class="field"><label for="donorName">Your name</label><input id="donorName" placeholder="Enter your name"></div>
+  <div class="field"><label for="donorEmail">Email address</label><input id="donorEmail" type="email" placeholder="Enter your email"></div>
+  <button class="btn btn-dark" id="donateEnquiry">Enquire about donating →</button>
+  <p class="smallprint">This form opens an email enquiry only. It does not collect payments or store donor data. No payment/UPI details are displayed until officially verified.</p>
+ </div>
+</div></section>
 
-  <section id="contact">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">Get in touch</div>
-        <h2>Contact Us</h2>
-        <p>For partnerships, volunteering, project information or support, please reach out.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-panel">
-          <h3>Gramin Medskill Foundation</h3>
-          <p><strong>Address:</strong><br>19, Beta, Laheriasarai,<br>Darbhanga, Bihar – 846003, India</p>
-          <p><strong>Email:</strong><br><a href="mailto:ranjanraju8472@gmail.com">ranjanraju8472@gmail.com</a></p>
-          <p><strong>Phone:</strong><br><a href="tel:+91XXXXXXXXXX">Please contact us by email for the current phone number.</a></p>
-          <p><strong>Website:</strong><br>ranjanraju8472-beep.github.io/Gramin-medskill-foundation-/</p>
-        </div>
-        <form id="contactForm">
-          <h3>Send an Enquiry</h3>
-          <label for="name">Your Name</label><input id="name" name="name" required placeholder="Enter your name">
-          <label for="email">Email Address</label><input id="email" name="email" type="email" required placeholder="Enter your email">
-          <label for="message">Your Message</label><textarea id="message" name="message" required placeholder="Write your message"></textarea>
-          <button class="btn btn-gold" type="submit">Send Enquiry by Email</button>
-          <p class="muted" style="font-size:.82rem;margin-top:10px">This button opens your email app with the enquiry details. It does not store form submissions on this website.</p>
-        </form>
-      </div>
-      <div class="notice">Interested in supporting our mission? Please email us to discuss current activities, partnership opportunities and verified donation details. Do not send money to an unverified account.</div>
-    </div>
-  </section>
+<section id="transparency"><div class="container">
+ <div class="section-top center"><div class="kicker">Trust & accountability</div><h2>Transparency matters.</h2><p>We aim to keep our organisational information clear. Please request current documentary proof directly from the Foundation.</p></div>
+ <div class="transparency-grid">
+  <div class="info"><h3>Legal identity</h3><p><strong>Gramin Medskill Foundation</strong><br>Section 8 Company<br>CIN: U86900BR2026NPL085011</p></div>
+  <div class="info"><h3>Tax approvals</h3><p>12AB and 80G approvals have been reported by the Foundation. Donors should verify certificate details, validity and eligibility before claiming any tax benefit.</p></div>
+  <div class="info"><h3>CSR registration</h3><p>CSR-1 registration has not yet been completed, according to the latest information supplied for this website. CSR funding eligibility must be checked before any proposal is submitted.</p></div>
+ </div>
+ <p style="margin-top:18px;color:var(--muted);font-size:.83rem">Annual reports, audited statements, project reports, approval certificates and utilisation details can be shared here once the Foundation has verified and approved the documents for publication. Do not publish unverified impact figures or beneficiary counts.</p>
+</div></section>
+
+<section class="bg-mint"><div class="container"><div class="cta-band"><h2>Want to volunteer, collaborate or support a rural health initiative?</h2><a class="btn btn-dark" href="#contact">Let's connect →</a></div></div></section>
+
+<section id="contact"><div class="container">
+ <div class="section-top center"><div class="kicker">Let's connect</div><h2>Get in touch with our team.</h2><p>For partnerships, volunteering, project information and donation enquiries.</p></div>
+ <div class="contact-grid">
+  <div class="contact-card"><h3>Gramin Medskill Foundation</h3>
+   <div class="contact-line"><small>Owner / Founder</small><span>Sanjeev Kumar Yadav</span></div>
+   <div class="contact-line"><small>Phone</small><a href="tel:+919973977720">+91 99739 77720</a></div>
+   <div class="contact-line"><small>Email</small><a href="mailto:ranjanraju8472@gmail.com">ranjanraju8472@gmail.com</a></div>
+   <div class="contact-line"><small>Address</small><span>19, Beta, Laheriasarai, Darbhanga, Bihar – 846003, India</span></div>
+   <div class="contact-line"><small>Registration</small><span>Section 8 Company · CIN U86900BR2026NPL085011</span></div>
+  </div>
+  <form class="contact-form" id="contactForm"><h3>Send us a message</h3>
+   <div class="field"><label for="name">Full name</label><input id="name" required placeholder="Your name"></div>
+   <div class="field"><label for="email">Email address</label><input id="email" type="email" required placeholder="you@example.com"></div>
+   <div class="field"><label for="subject">I'm contacting about</label><select id="subject"><option>General enquiry</option><option>Donation support</option><option>CSR / institutional partnership</option><option>Volunteering</option><option>Training / health awareness</option></select></div>
+   <div class="field"><label for="message">Message</label><textarea id="message" required placeholder="Write your message here..."></textarea></div>
+   <button class="btn btn-dark" type="submit">Send enquiry by email →</button>
+   <p class="smallprint">Your email app will open with the message prepared. This static website does not store form submissions.</p>
+  </form>
+ </div>
+</div></section>
 </main>
 
-<footer>
-  <div class="container footer-row">
-    <div><strong>GRAMIN MEDSKILL FOUNDATION</strong><br><small>Stronger Skills. Healthier Communities.</small></div>
-    <small>© <span id="year"></span> Gramin Medskill Foundation. All rights reserved.</small>
-  </div>
-</footer>
-<a class="top" href="#home" aria-label="Back to top">↑</a>
+<footer class="footer"><div class="container">
+ <div class="footer-grid">
+  <div><a class="brand" href="#home" style="color:white"><img src="logo.png" alt="" onerror="this.style.display='none'"><span>GRAMIN MEDSKILL<small style="color:#c7ef75">FOUNDATION</small></span></a><p style="margin-top:18px;max-width:360px">Stronger skills. Healthier villages. A community-focused effort for rural healthcare and awareness.</p></div>
+  <div><h4>Explore</h4><div class="footer-links"><a href="#about">About us</a><a href="#work">Our work</a><a href="#donate">Donate</a><a href="#transparency">Transparency</a></div></div>
+  <div><h4>Contact</h4><div class="footer-links"><a href="tel:+919973977720">+91 99739 77720</a><a href="mailto:ranjanraju8472@gmail.com">Email us</a><span>Darbhanga, Bihar 846003</span></div></div>
+ </div>
+ <div class="footer-bottom"><span>© <span id="year"></span> Gramin Medskill Foundation. All rights reserved.</span><span>Made for healthier rural communities.</span></div>
+ <p class="disclaimer">Website information is provided for general awareness. Donations should be made only after verifying the Foundation's official bank account, current approvals and valid receipt process. No online payment is processed on this website yet.</p>
+</div></footer>
+<a class="backtop" href="#home" aria-label="Back to top">↑</a>
 <script>
-  function closeMenu(){document.querySelector('nav').classList.remove('open')}
-  document.getElementById('year').textContent=new Date().getFullYear();
-  document.getElementById('contactForm').addEventListener('submit',function(e){
-    e.preventDefault();
-    const name=document.getElementById('name').value.trim();
-    const email=document.getElementById('email').value.trim();
-    const message=document.getElementById('message').value.trim();
-    const subject=encodeURIComponent('Website enquiry from '+name);
-    const body=encodeURIComponent('Name: '+name+'\\nEmail: '+email+'\\n\\nMessage:\\n'+message);
-    window.location.href='mailto:ranjanraju8472@gmail.com?subject='+subject+'&body='+body;
-  });
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));
+document.querySelectorAll('.amount').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.amount').forEach(x=>x.classList.remove('active'));btn.classList.add('active')}));
+document.getElementById('donateEnquiry').addEventListener('click',()=>{
+ const amount=document.querySelector('.amount.active').dataset.amount;
+ const name=document.getElementById('donorName').value.trim();
+ const email=document.getElementById('donorEmail').value.trim();
+ const subject=encodeURIComponent('Donation enquiry - Gramin Medskill Foundation');
+ const body=encodeURIComponent('Hello Gramin Medskill Foundation,\\n\\nI would like to enquire about making a donation.\\nSuggested amount: INR '+amount+'\\nName: '+name+'\\nEmail: '+email+'\\n\\nPlease share verified donation instructions and applicable receipt details.');
+ location.href='mailto:ranjanraju8472@gmail.com?subject='+subject+'&body='+body;
+});
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=document.getElementById('name').value.trim(),em=document.getElementById('email').value.trim(),s=document.getElementById('subject').value,m=document.getElementById('message').value.trim();
+ const subject=encodeURIComponent(s+' - Website enquiry');
+ const body=encodeURIComponent('Name: '+n+'\\nEmail: '+em+'\\nTopic: '+s+'\\n\\n'+m);
+ location.href='mailto:ranjanraju8472@gmail.com?subject='+subject+'&body='+body;
+});
 </script>
 </body>
 </html>
