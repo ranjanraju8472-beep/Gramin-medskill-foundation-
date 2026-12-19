@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ranjanraju8472-beep.github.io/Gramin-medskill-foundation-/sitemap.xml
